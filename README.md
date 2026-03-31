@@ -1,26 +1,23 @@
 # Intelligent AI Assistant for Team Support and Automation
 
-This project is an AI-based system for:
-- Gmail prioritization
-- Voice update transcription
-- Text summarization
-- MongoDB integration
+## 📌 Overview
+This project is an AI-powered assistant designed to help teams automate tasks and improve productivity.
 
-## Tech Stack
+## 🚀 Features
+- 📧 Gmail prioritization (High / Normal classification)
+- 🧠 AI-based text summarization
+- 🎤 Voice update transcription (Speech-to-Text)
+- 🗄️ MongoDB integration for data storage
+- 🌐 Flask web interface
+
+## 🛠️ Tech Stack
 - Python
 - Flask
+- HTML
 - Google APIs
 - MongoDB
 
-## Run
-pip install -r requirements.txt  
-cd backend  
+## ▶️ How to Run
+```bash
+cd backend
 python app.py
-## Features
-- Gmail Prioritization Demo
-- Email Priority Classification
-- Flask-based Web Interface
-
-## Screenshots
-- Home Page
-- Prioritized Emails Page
