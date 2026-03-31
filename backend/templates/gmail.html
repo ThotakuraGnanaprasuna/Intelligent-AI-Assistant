@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emails</title>
+</head>
+<body>
+
+<h2>Prioritized Emails</h2>
+
+{% for email in emails %}
+    <p><b>{{ email.sender }}</b> - {{ email.subject }} - {{ email.priority }}</p>
+{% endfor %}
+
+<br>
+<a href="/">Back</a>
+
+</body>
+</html>
